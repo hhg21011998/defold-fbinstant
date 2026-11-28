@@ -22,3 +22,6 @@ scale_mode = stretch
 [project]
 title = defold-fbinstant
 
+
+[library]
+include_dirs = fbinstant
